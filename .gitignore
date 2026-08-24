@@ -1,0 +1,17 @@
+# Generated reports
+output/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments, cache, and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.idea/
+.vscode/
